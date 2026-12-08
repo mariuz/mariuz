@@ -79,15 +79,15 @@ Classic shooters simulated and rendered **inside Firebird 6 compiled to WebAssem
 
 ### 📣 Latest announcements
 
+- 2026‑12‑06 · 🆕 [FlameRobin 26.11 and 26.12: background queries, readable statistics and a faster data grid](https://mapopa.blogspot.com/2026/12/flamerobin-2611-and-2612-background.html)
 - 2026‑11‑28 · 🆕 [**DoomUE '98**](https://github.com/mariuz/unreal-doom-98): the Unreal Engine 5.9 Doom port taken towards an imagined 1998 id Tech 2 / GoldSrc look
 - 2026‑11‑26 · 🆕 [**minibird**](https://github.com/mariuz/minibird): Firebird SQL as a single executable. One static binary, no install, a `.fbdb` directory is the database
 - 2026‑11‑14 · [**HypeCubeJam**](https://github.com/mariuz/HypeCubeJam): a multiplayer space shooter in a 4‑D hypercube of sectors, made in Unreal Engine 5.9 for the 2026 Epic AI MegaJam. [Play on itch.io](https://mariuz.itch.io/hypecubejam) · [trailer](https://youtu.be/iwO5n33EsUc)
 - 2026‑10‑30 · [fb-cpp 1.0.0: a feature-complete modern C++ wrapper for Firebird](https://mapopa.blogspot.com/2026/10/fb-cpp-100-feature-complete-modern-c.html)
 - 2026‑10‑27 · [Introducing fbadmin and cloudnative-firebird: a web admin tool and a Kubernetes operator for Firebird](https://mapopa.blogspot.com/2026/10/introducing-fbadmin-and-cloudnative.html)
 - 2026‑10‑27 · [Electric Firebird / firebird-wasm: six releases in four days (v0.10.0 to v0.14.0)](https://mapopa.blogspot.com/2026/10/electric-firebird-firebird-wasm-six.html)
-- 2026‑10‑21 · [Firebird can now be built with CMake + Clang on Windows, Linux and macOS](https://mapopa.blogspot.com/2026/10/firebird-can-now-be-built-with-cmake.html)
 
-**Latest releases:** [FlameRobin v26.12.2](https://github.com/mariuz/flamerobin/releases) · [fbadmin v2.4.0](https://github.com/mariuz/fbadmin/releases) · [cloudnative‑firebird v0.197.0](https://github.com/mariuz/cloudnative-firebird/releases) · [minibird v0.4.6](https://github.com/mariuz/minibird/releases) · [FirebirdREST v0.12.0](https://github.com/mariuz/firebirdrest/releases) · [castle‑quake2 v0.34.0](https://github.com/mariuz/castle-quake2/releases) · [castle‑quake1 v0.3.92](https://github.com/mariuz/castle-quake1/releases) · [HypeCubeJam v0.23.0](https://github.com/mariuz/HypeCubeJam/releases) · [electric‑firebird v0.20.3](https://github.com/mariuz/electric-firebird/releases)
+**Latest releases:** [FlameRobin v26.12.2](https://github.com/mariuz/flamerobin/releases) · [fbadmin v2.4.1](https://github.com/mariuz/fbadmin/releases) · [cloudnative‑firebird v0.198.0](https://github.com/mariuz/cloudnative-firebird/releases) · [minibird v0.4.6](https://github.com/mariuz/minibird/releases) · [FirebirdREST v0.12.0](https://github.com/mariuz/firebirdrest/releases) · [castle‑quake2 v0.34.0](https://github.com/mariuz/castle-quake2/releases) · [castle‑quake1 v0.3.100](https://github.com/mariuz/castle-quake1/releases) · [castle‑doom3 v0.17.0](https://github.com/mariuz/castle-doom3/releases) · [HypeCubeJam v0.23.0](https://github.com/mariuz/HypeCubeJam/releases) · [electric‑firebird v0.30.0](https://github.com/mariuz/electric-firebird/releases)
 
 → [All posts](https://mapopa.blogspot.com) · [mariuz.github.io](https://mariuz.github.io/)
 
